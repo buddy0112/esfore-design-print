@@ -1,0 +1,29 @@
+{
+  "name": "esfore-design-print",
+  "description": "ESFORE Design N Print - Modern design and printing services website",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vinxi dev",
+    "build": "vinxi build",
+    "preview": "vinxi preview",
+    "start": "vinxi start"
+  },
+  "dependencies": {
+    "@tanstack/react-start": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "^0.344.0"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "autoprefixer": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest",
+    "vite": "latest",
+    "vinxi": "latest"
+  }
+}
